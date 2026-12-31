@@ -1,6 +1,6 @@
 module github.com/rivo/tview
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/gdamore/tcell/v2 v2.7.1
@@ -13,5 +13,5 @@ require (
 	github.com/mattn/go-runewidth v0.0.15 // indirect
 	golang.org/x/sys v0.17.0 // indirect
 	golang.org/x/term v0.17.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
